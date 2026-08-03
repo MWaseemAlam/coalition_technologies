@@ -3,13 +3,8 @@
 <li data-task-id="{{ $task->id }}" class="card overflow-hidden">
     <div class="flex items-center gap-1 px-2 py-2 sm:gap-2 sm:px-3">
         <button type="button" data-drag-handle class="btn btn-ghost cursor-grab px-1 active:cursor-grabbing">
-            <svg class="size-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
-                <circle cx="7" cy="4" r="1.5" />
-                <circle cx="13" cy="4" r="1.5" />
-                <circle cx="7" cy="10" r="1.5" />
-                <circle cx="13" cy="10" r="1.5" />
-                <circle cx="7" cy="16" r="1.5" />
-                <circle cx="13" cy="16" r="1.5" />
+            <svg class="size-4" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M10 3v14M6 6l4-3 4 3M6 14l4 3 4-3" />
             </svg>
             <span class="sr-only">Drag to reorder {{ $task->name }}</span>
         </button>
