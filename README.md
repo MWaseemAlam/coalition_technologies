@@ -29,7 +29,7 @@ Built on Laravel 12.
 ### 1. Install dependencies
 
 ```bash
-git clone <repository-url> task-manager
+git clone https://github.com/MWaseemAlam/coalition_technologies task-manager
 cd task-manager
 composer install
 npm install
